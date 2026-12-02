@@ -1,0 +1,1844 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background: #f8f8f7;
+    color: #173f55;
+}
+
+
+/* ==================================================
+   NAVBAR
+================================================== */
+
+.navbar {
+    position: absolute;
+
+    top: 20px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: calc(100% - 60px);
+    max-width: 1550px;
+
+    height: 72px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 10px 24px;
+
+    background:
+        rgba(22, 91, 123, 0.78);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border-radius: 35px;
+
+    z-index: 10;
+
+    color: white;
+}
+
+
+/* ==================================================
+   LOGO
+================================================== */
+
+.logo-area {
+    width: 130px;
+
+    display: flex;
+    align-items: center;
+}
+
+.logo-area img {
+    width: 68px;
+    height: auto;
+
+    object-fit: contain;
+}
+
+
+/* ==================================================
+   MENU
+================================================== */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+
+    gap: 30px;
+
+    flex: 1;
+}
+
+.nav-menu a {
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    white-space: nowrap;
+
+    opacity: 0.95;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    font-weight: bold;
+
+    border-bottom:
+        2px solid white;
+
+    padding-bottom: 6px;
+}
+
+
+/* ==================================================
+   RIGHT NAV
+================================================== */
+
+.nav-right {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+/* ==================================================
+   NAVBAR SEARCH
+================================================== */
+
+.search-small {
+    width: 155px;
+    height: 42px;
+
+    background: white;
+
+    border-radius: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 13px;
+
+    color: #183f55;
+}
+
+.search-small span {
+    font-size: 17px;
+}
+
+.search-small input {
+    width: 100%;
+
+    border: none;
+    outline: none;
+
+    font-size: 13px;
+
+    padding-left: 7px;
+}
+
+
+/* ==================================================
+   FAVORITE
+================================================== */
+
+.favorite-btn {
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.8);
+
+    background:
+        rgba(255, 255, 255, 0.12);
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 18px;
+}
+
+
+/* ==================================================
+   PROFILE
+================================================== */
+
+.review-profile {
+    width: 35px !important;
+    height: 35px !important;
+    min-width: 35px !important;
+    min-height: 35px !important;
+
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+/* =========================
+   REVIEWS
+========================= */
+
+.reviews-section {
+    width: 92%;
+    margin: 45px auto 70px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.review-card {
+    display: flex;
+    align-items: center;
+
+    min-height: 100px;
+    padding: 20px 25px;
+
+    background: #ffffff;
+    border: 1px solid #e3e3e3;
+    border-radius: 18px;
+
+    box-sizing: border-box;
+}
+
+/* PROFILE KECIL & BULAT */
+.review-profile {
+    width: 45px;
+    height: 45px;
+
+    min-width: 45px;
+    min-height: 45px;
+
+    border-radius: 50%;
+    overflow: hidden;
+
+    margin-right: 18px;
+}
+
+.review-profile img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    border-radius: 50%;
+
+    display: block;
+}
+
+/* KOMENTAR */
+.review-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.review-text p {
+    margin: 0 0 7px;
+
+    font-size: 16px;
+    line-height: 1.4;
+
+    color: #173f55;
+}
+
+.review-text strong {
+    display: block;
+
+    font-size: 15px;
+
+    color: #173f55;
+}
+
+/* BINTANG */
+.review-stars {
+    margin-left: 20px;
+
+    font-size: 20px;
+    letter-spacing: 2px;
+
+    color: #f5b400;
+
+    white-space: nowrap;
+}
+
+.review-profile img {
+    width: 35px !important;
+    height: 35px !important;
+
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* ==================================================
+   HERO
+================================================== */
+
+.hero {
+    height: 625px;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background-image:
+        url("../assets/images/home/hero-home.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+}
+
+
+.hero-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 35, 50, 0.48),
+            rgba(0, 35, 50, 0.05)
+        );
+}
+
+
+/* ==================================================
+   HERO CONTENT
+================================================== */
+
+.hero-content {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    max-width: 1400px;
+
+    padding: 80px 60px 0;
+
+    color: white;
+}
+
+.hero-small {
+    font-size: 20px;
+
+    font-weight: bold;
+
+    margin-bottom: 8px;
+}
+
+.hero-content h1 {
+    font-family:
+        Georgia,
+        serif;
+
+    font-size: 60px;
+
+    max-width: 700px;
+
+    line-height: 1.05;
+
+    margin-bottom: 12px;
+}
+
+.hero-description {
+    font-size: 20px;
+
+    line-height: 1.5;
+
+    font-weight: 500;
+
+    max-width: 600px;
+}
+
+
+/* ==================================================
+   MAIN SEARCH BAR
+================================================== */
+
+.travel-search {
+    position: absolute;
+
+    bottom: 20px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: calc(100% - 180px);
+
+    max-width: 1300px;
+
+    min-height: 70px;
+
+    background: white;
+
+    border-radius: 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 7px 10px;
+
+    box-shadow:
+        0 7px 20px
+        rgba(0, 0, 0, 0.22);
+
+    z-index: 5;
+}
+
+
+.search-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    height: 50px;
+
+    padding: 0 25px;
+
+    border-right:
+        1px solid #ddd;
+
+    flex: 1;
+}
+
+
+.search-item span {
+    font-size: 19px;
+}
+
+
+.search-item input,
+.search-item button {
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: #173f55;
+
+    font-size: 14px;
+
+    width: 100%;
+}
+
+
+.search-item button {
+    cursor: pointer;
+
+    text-align: left;
+}
+
+
+.search-button {
+    border: none;
+
+    background: #174c68;
+
+    color: white;
+
+    padding:
+        15px 30px;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+}
+
+
+/* ==================================================
+   MAIN
+================================================== */
+
+.main-content {
+    max-width: 1550px;
+
+    margin: auto;
+
+    padding:
+        45px 60px 70px;
+}
+
+
+/* ==================================================
+   SECTION
+================================================== */
+
+.section {
+    margin-bottom: 55px;
+}
+
+
+.section-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 22px;
+
+    margin-bottom: 22px;
+}
+
+
+.section-title h2 {
+    font-family:
+        Georgia,
+        serif;
+
+    font-size: 26px;
+
+    font-weight: normal;
+
+    color: #173f55;
+}
+
+
+.section-title span {
+    width: 55px;
+
+    height: 2px;
+
+    background: #d47a48;
+}
+
+
+/* ==================================================
+   POPULAR DESTINATION
+================================================== */
+
+.destination-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 18px;
+}
+
+
+.destination-card {
+    min-width: 0;
+}
+
+
+.destination-image {
+    position: relative;
+
+    width: 100%;
+
+    height: 190px;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+}
+
+
+.destination-image img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: 0.3s;
+}
+
+
+.destination-card:hover img {
+    transform: scale(1.05);
+}
+
+
+.heart {
+    position: absolute;
+
+    top: 12px;
+    right: 12px;
+
+    width: 38px;
+    height: 38px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255, 255, 255, 0.82);
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 18px;
+}
+
+
+.destination-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 14px 6px 16px;
+
+    gap: 12px;
+}
+
+.destination-info h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1d3440;
+
+    margin: 0;
+}
+
+.destination-card .rating {
+    color: #f5bd20;
+
+    font-size: 23px !important;
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    letter-spacing: 1px;
+
+    line-height: 1;
+}
+
+
+.rating {
+    color: #f5bd20;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+
+/* ==================================================
+   EXPERIENCE
+================================================== */
+
+.experience-section {
+    margin-top: 25px;
+}
+
+
+.experience-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(6, 1fr);
+
+    gap: 30px;
+
+    max-width: 1000px;
+
+    margin: 0 auto;
+}
+
+
+.experience-item {
+    text-align: center;
+}
+
+
+.experience-icon {
+    width: 75px;
+
+    height: 75px;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    background:
+        #eee8d8;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 34px;
+
+    color: #193d50;
+}
+
+
+.experience-item p {
+    font-size: 12px;
+
+    margin-top: 12px;
+
+    color: #263d47;
+}
+
+
+/* ==================================================
+   FEATURE CARDS
+================================================== */
+
+.feature-section {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 18px;
+
+    margin:
+        30px 5px 40px;
+}
+
+
+.feature-card {
+    height: 210px;
+
+    position: relative;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+}
+
+
+.feature-card img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+.feature-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.50),
+            rgba(0, 0, 0, 0.05)
+        );
+}
+
+
+.feature-content {
+    position: absolute;
+
+    left: 28px;
+
+    bottom: 25px;
+
+    color: white;
+}
+
+
+.feature-content h2 {
+    font-family:
+        Georgia,
+        serif;
+
+    font-size: 24px;
+
+    margin-bottom: 5px;
+}
+
+
+.feature-content p {
+    font-size: 13px;
+
+    line-height: 1.5;
+
+    margin-bottom: 12px;
+}
+
+
+.feature-content a {
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 12px;
+}
+
+
+/* ==================================================
+   TIPS
+================================================== */
+
+.tips-section {
+    display: grid;
+
+    grid-template-columns:
+        1.6fr 1fr;
+
+    gap: 18px;
+
+    margin-bottom: 40px;
+}
+
+
+.tips-main {
+    position: relative;
+
+    height: 220px;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+}
+
+
+.tips-main img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+.tips-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.48),
+            transparent
+        );
+}
+
+
+.tips-content {
+    position: absolute;
+
+    left: 30px;
+
+    bottom: 25px;
+
+    color: white;
+}
+
+
+.tips-content h2 {
+    font-family:
+        Georgia,
+        serif;
+
+    font-size: 28px;
+
+    line-height: 1.05;
+
+    margin-bottom: 10px;
+}
+
+
+.tips-content a {
+    color: white;
+
+    font-size: 13px;
+
+    text-decoration: none;
+}
+
+
+/* ==================================================
+   SMALL TIPS
+================================================== */
+
+.tips-small {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 12px;
+}
+
+
+.tips-small article {
+    background: white;
+
+    border-radius: 13px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 4px 12px
+        rgba(0, 0, 0, 0.12);
+}
+
+
+.tips-small img {
+    width: 100%;
+
+    height: 125px;
+
+    object-fit: cover;
+}
+
+
+.tips-small div {
+    padding: 9px;
+}
+
+
+.tips-small h3 {
+    font-size: 12px;
+
+    line-height: 1.4;
+}
+
+
+.tips-small p {
+    font-size: 10px;
+
+    margin-top: 6px;
+}
+
+
+/* ==================================================
+   PHOTO GRID
+================================================== */
+
+.photo-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 12px;
+
+    margin-bottom: 50px;
+}
+
+
+.photo-grid img {
+    width: 100%;
+
+    height: 125px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+}
+
+
+/* ==================================================
+   TESTIMONIAL
+================================================== */
+
+.testimonial-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    margin-bottom: 60px;
+}
+
+.testimonial {
+    min-height: 135px;
+
+    background: white;
+
+    border: 1px solid #e5e5e5;
+
+    border-radius: 18px;
+
+    padding: 25px 28px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.testimonial-user {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.user-avatar {
+    width: 52px;
+    height: 52px;
+
+    min-width: 52px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #e9e1d0;
+
+    font-size: 22px;
+}
+
+.testimonial-user p {
+    font-size: 15px;
+
+    line-height: 1.5;
+
+    color: #42535b;
+
+    max-width: 260px;
+
+    margin: 0;
+}
+
+.testimonial-user strong {
+    font-size: 15px;
+
+    display: block;
+
+    margin-top: 7px;
+
+    color: #173f55;
+}
+
+.stars {
+    color: #f6c400;
+
+    font-size: 25px;
+
+    white-space: nowrap;
+
+    letter-spacing: 2px;
+
+    margin-left: 15px;
+}
+
+
+/* ==================================================
+   FOOTER
+================================================== */
+
+.footer {
+    min-height: 190px;
+
+    background: #173f55;
+
+    color: white;
+
+    padding:
+        40px 70px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 40px;
+
+    border-radius:
+        28px 28px 0 0;
+}
+
+
+.footer-logo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+}
+
+
+.footer-logo img {
+    width: 75px;
+
+    height: auto;
+}
+
+
+.footer-logo p {
+    font-family:
+        Georgia,
+        serif;
+
+    font-size: 16px;
+
+    font-style: italic;
+}
+
+
+.footer-links {
+    display: flex;
+
+    gap: 28px;
+}
+
+
+.footer-links a {
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    opacity: 0.9;
+}
+
+
+.footer-links a:hover {
+    opacity: 1;
+}
+
+
+.social {
+    display: flex;
+
+    gap: 15px;
+
+    font-size: 17px;
+}
+
+
+/* ==================================================
+   LARGE SCREEN
+================================================== */
+
+@media (min-width: 1600px) {
+
+    .navbar {
+        max-width: 1650px;
+        height: 78px;
+    }
+
+    .logo-area img {
+        width: 75px;
+    }
+
+    .nav-menu a {
+        font-size: 15px;
+    }
+
+    .search-small {
+        width: 170px;
+        height: 45px;
+    }
+
+    .profile img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .hero {
+        height: 680px;
+    }
+
+    .hero-content {
+        max-width: 1500px;
+    }
+
+    .hero-content h1 {
+        font-size: 68px;
+    }
+
+    .hero-description {
+        font-size: 21px;
+    }
+
+    .travel-search {
+        max-width: 1400px;
+        min-height: 76px;
+    }
+
+    .main-content {
+        max-width: 1650px;
+    }
+
+    .destination-image {
+        height: 220px;
+    }
+
+    .destination-info h3 {
+        font-size: 15px;
+    }
+
+    .rating {
+        font-size: 15px;
+    }
+}
+
+
+/* ==================================================
+   TABLET
+================================================== */
+
+@media (max-width: 1100px) {
+
+    .navbar {
+        width: calc(100% - 30px);
+    }
+
+    .nav-menu {
+        gap: 18px;
+    }
+
+    .nav-menu a {
+        font-size: 12px;
+    }
+
+    .logo-area {
+        width: 100px;
+    }
+
+    .logo-area img {
+        width: 58px;
+    }
+
+    .search-small {
+        width: 110px;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .travel-search {
+        width: calc(100% - 60px);
+    }
+
+    .destination-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .experience-grid {
+        grid-template-columns:
+            repeat(3, 1fr);
+    }
+
+    .tips-section {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonial-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ==================================================
+   MOBILE
+================================================== */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        width: calc(100% - 20px);
+
+        height: 60px;
+
+        padding:
+            8px 14px;
+    }
+
+    .logo-area {
+        width: auto;
+    }
+
+    .logo-area img {
+        width: 52px;
+    }
+
+    .nav-menu {
+        display: none;
+    }
+
+    .nav-right {
+        margin-left: auto;
+
+        gap: 8px;
+    }
+
+    .search-small {
+        width: 90px;
+
+        height: 34px;
+    }
+
+    .search-small input {
+        font-size: 10px;
+    }
+
+    .favorite-btn {
+        width: 34px;
+        height: 34px;
+    }
+
+    .profile img {
+        width: 36px;
+        height: 36px;
+    }
+
+    .hero {
+        height: 620px;
+    }
+
+    .hero-content {
+        padding:
+            80px 25px 0;
+    }
+
+    .hero-small {
+        font-size: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .travel-search {
+        width:
+            calc(100% - 25px);
+
+        flex-wrap: wrap;
+
+        padding: 10px;
+
+        min-height: auto;
+    }
+
+    .search-item {
+        width: 50%;
+
+        flex: none;
+
+        border: none;
+
+        height: 45px;
+
+        padding: 0 10px;
+    }
+
+    .search-item span {
+        font-size: 14px;
+    }
+
+    .search-item input,
+    .search-item button {
+        font-size: 11px;
+    }
+
+    .search-button {
+        width: 100%;
+
+        margin-top: 5px;
+    }
+
+    .main-content {
+        padding:
+            25px 15px 40px;
+    }
+
+    .section-title h2 {
+        font-size: 21px;
+    }
+
+    .destination-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap: 12px;
+    }
+
+    .destination-image {
+        height: 135px;
+    }
+
+    .destination-info h3 {
+        font-size: 11px;
+    }
+
+    .rating {
+        font-size: 11px;
+    }
+
+    .experience-grid {
+        grid-template-columns:
+            repeat(3, 1fr);
+
+        gap: 15px;
+    }
+
+    .experience-icon {
+        width: 60px;
+        height: 60px;
+
+        font-size: 26px;
+    }
+
+    .experience-item p {
+        font-size: 10px;
+    }
+
+    .feature-section {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .footer {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding:
+            35px 20px;
+    }
+
+    .footer-logo {
+        flex-direction: column;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+}
+
+/* ==========================================
+   DESKTOP NAVBAR - BESARKAN SEMUANYA
+========================================== */
+
+@media (min-width: 1000px) {
+
+    .navbar {
+        height: 85px !important;
+        padding: 0 35px !important;
+
+        display: flex !important;
+        align-items: center !important;
+    }
+
+    /* LOGO */
+    .navbar .logo,
+    .navbar .brand,
+    .navbar img {
+        max-height: 58px !important;
+        width: auto !important;
+    }
+
+    /* MENU */
+    .navbar nav a,
+    .navbar .nav-links a,
+    .navbar .menu a {
+        font-size: 18px !important;
+        font-weight: 500 !important;
+
+        padding: 10px 14px !important;
+    }
+
+    /* JARAK ANTAR MENU */
+    .navbar nav,
+    .navbar .nav-links,
+    .navbar .menu {
+        gap: 10px !important;
+    }
+
+    /* SEARCH */
+    .navbar .search,
+    .navbar .search-box,
+    .navbar input[type="search"] {
+        width: 185px !important;
+        height: 48px !important;
+
+        font-size: 16px !important;
+    }
+
+    /* TOMBOL FAVORITE */
+    .navbar .favorite,
+    .navbar .wishlist,
+    .navbar .heart {
+        width: 48px !important;
+        height: 48px !important;
+
+        font-size: 22px !important;
+    }
+
+    /* PROFILE */
+    .navbar .profile,
+    .navbar .profile img,
+    .navbar .user-profile {
+        width: 48px !important;
+        height: 48px !important;
+
+        min-width: 48px !important;
+        min-height: 48px !important;
+
+        border-radius: 50% !important;
+    }
+}
+
+/* ==========================================
+   FOOTER - DESKTOP BESAR
+========================================== */
+
+@media (min-width: 1000px) {
+
+    footer {
+        min-height: 220px !important;
+        padding: 55px 80px !important;
+
+        display: flex !important;
+        align-items: center !important;
+    }
+
+    /* LOGO TRIPORA */
+    footer .footer-logo img,
+    footer img {
+        width: 95px !important;
+        height: auto !important;
+        max-width: 95px !important;
+    }
+
+    /* TULISAN EXPLORE EXPERIENCE TOGETHER */
+    footer .footer-tagline,
+    footer .tagline {
+        font-size: 22px !important;
+        line-height: 1.4 !important;
+    }
+
+    /* MENU FOOTER */
+    footer nav a,
+    footer .footer-nav a,
+    footer .footer-links a {
+        font-size: 17px !important;
+        font-weight: 500 !important;
+
+        padding: 8px 10px !important;
+    }
+
+    /* JARAK MENU */
+    footer nav,
+    footer .footer-nav,
+    footer .footer-links {
+        gap: 18px !important;
+    }
+
+    /* ICON KANAN */
+    footer .social-icons,
+    footer .socials,
+    footer .footer-social {
+        display: flex !important;
+        align-items: center !important;
+        gap: 18px !important;
+    }
+
+    footer .social-icons i,
+    footer .socials i,
+    footer .footer-social i,
+    footer .social-icons a,
+    footer .socials a,
+    footer .footer-social a {
+        font-size: 23px !important;
+    }
+}
+/* ==================================================
+   REVIEWS / TESTIMONIAL
+================================================== */
+
+.reviews-section {
+    width: 100%;
+    max-width: 1480px;
+    margin: 60px auto 90px;
+    padding: 0 40px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+
+    box-sizing: border-box;
+}
+
+
+/* CARD */
+
+.review-card {
+    width: 100%;
+    min-height: 145px;
+
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 20px;
+
+    padding: 28px 30px;
+
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    box-sizing: border-box;
+
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+
+/* PROFILE */
+
+.review-profile {
+    width: 64px;
+    height: 64px;
+
+    min-width: 64px;
+    min-height: 64px;
+
+    border-radius: 50%;
+    overflow: hidden;
+
+    background: #eee5d3;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.review-profile img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+    display: block;
+}
+
+
+/* COMMENT */
+
+.review-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.review-text p {
+    margin: 0 0 8px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 18px;
+    line-height: 1.5;
+
+    color: #123f5b;
+}
+
+.review-text strong {
+    display: block;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    color: #073b5c;
+}
+
+
+/* STARS */
+
+.review-stars {
+    flex-shrink: 0;
+
+    font-size: 24px;
+    line-height: 1;
+
+    color: #f5b400;
+
+    letter-spacing: 2px;
+}
+
+
+/* ==================================================
+   RESPONSIVE
+================================================== */
+
+@media (max-width: 1100px) {
+
+    .reviews-section {
+        grid-template-columns: 1fr;
+        max-width: 900px;
+    }
+
+    .review-card {
+        min-height: 135px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .reviews-section {
+        padding: 0 20px;
+        gap: 20px;
+    }
+
+    .review-card {
+        padding: 22px;
+        gap: 16px;
+    }
+
+    .review-profile {
+        width: 52px;
+        height: 52px;
+
+        min-width: 52px;
+        min-height: 52px;
+    }
+
+    .review-text p {
+        font-size: 15px;
+    }
+
+    .review-text strong {
+        font-size: 15px;
+    }
+
+    .review-stars {
+        font-size: 18px;
+        letter-spacing: 1px;
+    }
+}
+/* =========================================================
+   FEATURED TRAVEL — BESARKAN SEMUA TEKS
+========================================================= */
+
+.feature-content h2 {
+    font-size: 42px !important;
+    line-height: 1.15 !important;
+    font-weight: 700 !important;
+    margin: 0 0 14px 0 !important;
+}
+
+.feature-content p {
+    font-size: 22px !important;
+    line-height: 1.4 !important;
+    margin: 0 0 20px 0 !important;
+}
+
+.feature-content a {
+    font-size: 20px !important;
+    font-weight: 600 !important;
+}
+
+
+/* =========================================================
+   TRAVEL TIPS — BESARKAN TEKS UTAMA
+========================================================= */
+
+.tips-content h2 {
+    font-size: 44px !important;
+    line-height: 1.12 !important;
+    font-weight: 700 !important;
+    margin: 0 0 18px 0 !important;
+}
+
+.tips-content a {
+    font-size: 21px !important;
+    font-weight: 600 !important;
+}
+
+
+/* =========================================================
+   TRAVEL TIPS — CARD KANAN
+========================================================= */
+
+.tips-small h3 {
+    font-size: 21px !important;
+    line-height: 1.3 !important;
+    font-weight: 700 !important;
+    margin: 0 0 10px 0 !important;
+}
+
+.tips-small p {
+    font-size: 18px !important;
+    line-height: 1.4 !important;
+}
+
+
+/* =========================================================
+   POSISI TEKS
+========================================================= */
+
+.feature-content {
+    left: 40px !important;
+    bottom: 35px !important;
+}
+
+.tips-content {
+    left: 40px !important;
+    bottom: 35px !important;
+}
+
+
+/* =========================================================
+   SUPAYA CARD KANAN TIPS TULISANNYA ENAK DIBACA
+========================================================= */
+
+.tips-small article div {
+    padding: 18px !important;
+}
